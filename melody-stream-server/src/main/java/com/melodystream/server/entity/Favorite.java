@@ -29,6 +29,4 @@ public class Favorite {
     @TableField(fill = FieldFill.INSERT_UPDATE)
     private LocalDateTime updateTime;
 
-    @TableLogic(value = "0", delval = "1")
-    private Integer delFlag;
 }

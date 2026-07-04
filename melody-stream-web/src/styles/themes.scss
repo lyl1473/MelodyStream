@@ -1,0 +1,48 @@
+// ===== 主题：极光蓝（默认，改为网易云红白风格） =====
+:root,
+[data-theme="aurora"] {
+  --color-primary: #C20C0C;
+  --color-primary-hover: #a00a0a;
+  --color-bg: #f5f5f5;
+  --color-text: #333;
+  --color-text-secondary: #999;
+  --color-card-bg: #ffffff;
+  --color-border: #e0e0e0;
+  --nav-bg: #C20C0C;
+  --nav-text: #fff;
+  --sidebar-bg: #f9f9f9;
+  --player-bg: #fff;
+  --player-border: #e0e0e0;
+}
+
+// ===== 主题：暗夜黑 =====
+[data-theme="dark"] {
+  --color-primary: #C20C0C;
+  --color-primary-hover: #a00a0a;
+  --color-bg: #1a1a1a;
+  --color-text: #ccc;
+  --color-text-secondary: #888;
+  --color-card-bg: #2a2a2a;
+  --color-border: #444;
+  --nav-bg: #8b0000;
+  --nav-text: #fff;
+  --sidebar-bg: #222;
+  --player-bg: #2a2a2a;
+  --player-border: #444;
+}
+
+// ===== 主题：樱花粉 =====
+[data-theme="sakura"] {
+  --color-primary: #e91e63;
+  --color-primary-hover: #c2185b;
+  --color-bg: #fff5f7;
+  --color-text: #4a2040;
+  --color-text-secondary: #888;
+  --color-card-bg: #ffffff;
+  --color-border: #fce4ec;
+  --nav-bg: #e91e63;
+  --nav-text: #fff;
+  --sidebar-bg: #fff5f7;
+  --player-bg: #fff;
+  --player-border: #fce4ec;
+}

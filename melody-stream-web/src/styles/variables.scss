@@ -1,0 +1,15 @@
+// SCSS 变量 - 引用 CSS 变量
+$color-primary: var(--color-primary);
+$color-bg: var(--color-bg);
+$color-text: var(--color-text);
+$color-text-secondary: var(--color-text-secondary);
+$color-card-bg: var(--color-card-bg);
+$color-border: var(--color-border);
+$color-nav-bg: var(--nav-bg);
+$color-nav-text: var(--nav-text);
+
+// 固定值
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-round: 24px;

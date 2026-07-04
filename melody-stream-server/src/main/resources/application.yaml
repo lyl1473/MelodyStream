@@ -1,5 +1,7 @@
 server:
   port: 8000
+  tomcat:
+    uri-encoding: UTF-8
 
 spring:
   application:
@@ -39,3 +41,6 @@ melodystream:
   jwt:
     secret: MelodyStreamSecretKeyForJWT2024ByYourNameAtLeast256BitsLong!!!
     expiration: 86400000
+  ai:
+    api-key: sk-placeholder
+    model: moonshot-v1-8k

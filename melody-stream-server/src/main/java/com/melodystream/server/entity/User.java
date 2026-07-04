@@ -21,6 +21,8 @@ public class User {
 
     private String email;
 
+    private String phone;
+
     private Integer gender;
 
     private String signature;

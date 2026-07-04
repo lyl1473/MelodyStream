@@ -38,14 +38,23 @@ public class JwtAuthFilter extends OncePerRequestFilter {
             return;
         }
 
-        // 登录和注册接口放行
-        if (path.equals("/api/v1/auth/login") || path.equals("/api/v1/auth/register")) {
+        // 登录、注册、验证码等接口放行
+        if (path.startsWith("/api/v1/auth/")) {
             filterChain.doFilter(request, response);
             return;
         }
 
         // 非 /api/v1/ 路径放行
         if (!path.startsWith("/api/v1/")) {
+            filterChain.doFilter(request, response);
+            return;
+        }
+
+        // 公开接口放行（无需登录）
+        if (path.startsWith("/api/v1/discover/") || path.startsWith("/api/v1/search")
+                || path.startsWith("/api/v1/ai/")
+                || path.startsWith("/api/v1/artists") || path.startsWith("/api/v1/albums")
+                || path.startsWith("/api/v1/lyric/")) {
             filterChain.doFilter(request, response);
             return;
         }
